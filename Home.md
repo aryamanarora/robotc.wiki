@@ -21,7 +21,7 @@ void forward_cm(float cm) {
 ## Turning
 
 ### Swing turns
-Please never do these, do a [pivot turn](/#Pivot_turns) instead.
+Please never do these, do a [pivot turn](#pivot-turns) instead.
 
 ```c
 void swing_turn(float degrees) {
