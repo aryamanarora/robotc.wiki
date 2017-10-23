@@ -70,3 +70,9 @@ void pivot_turn(float degrees) {
 ```
 
 `nMotorEncoderTarget[motorB]` seems to vary daily though... expect anything between `350 * (degrees/180)` and `390 * (degrees/180)`.
+
+## Times
+```c
+ClearTimer(T1); // resets timer 1 (there are 4 timers)
+time1[T1]; // time in ms
+```
