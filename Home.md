@@ -1,5 +1,7 @@
 Some notes.
 
+The [holy grail](http://www.robotc.net/wikiarchive/NXT).
+
 ## Straight movement
 ```c
 void forward(float revolutions) {
